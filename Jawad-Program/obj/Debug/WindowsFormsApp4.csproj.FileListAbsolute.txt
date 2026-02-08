@@ -1,0 +1,189 @@
+C:\Users\PC\source\repos\WindowsFormsApp4\bin\Debug\WindowsFormsApp4.exe.config
+C:\Users\PC\source\repos\WindowsFormsApp4\bin\Debug\WindowsFormsApp4.exe
+C:\Users\PC\source\repos\WindowsFormsApp4\bin\Debug\WindowsFormsApp4.pdb
+C:\Users\PC\source\repos\WindowsFormsApp4\obj\Debug\WindowsFormsApp4.csproj.AssemblyReference.cache
+C:\Users\PC\source\repos\WindowsFormsApp4\obj\Debug\WindowsFormsApp4.csproj.SuggestedBindingRedirects.cache
+C:\Users\PC\source\repos\WindowsFormsApp4\obj\Debug\WindowsFormsApp4.Properties.Resources.resources
+C:\Users\PC\source\repos\WindowsFormsApp4\obj\Debug\WindowsFormsApp4.csproj.GenerateResource.cache
+C:\Users\PC\source\repos\WindowsFormsApp4\obj\Debug\WindowsFormsApp4.csproj.CoreCompileInputs.cache
+C:\Users\PC\source\repos\WindowsFormsApp4\obj\Debug\WindowsFormsApp4.exe
+C:\Users\PC\source\repos\WindowsFormsApp4\obj\Debug\WindowsFormsApp4.pdb
+C:\Users\PC\source\repos\WindowsFormsApp4\obj\Debug\WindowsFormsApp4.CustomerForm.resources
+C:\Users\PC\source\repos\WindowsFormsApp4\obj\Debug\WindowsFormsApp4.MainForm.resources
+C:\Users\PC\source\repos\WindowsFormsApp4\obj\Debug\WindowsFormsApp4.StatementForm.resources
+C:\Users\PC\source\repos\WindowsFormsApp4\bin\Debug\DryIoc.dll
+C:\Users\PC\source\repos\WindowsFormsApp4\bin\Debug\System.ValueTuple.dll
+C:\Users\PC\source\repos\WindowsFormsApp4\bin\Debug\DryIoc.xml
+C:\Users\PC\source\repos\WindowsFormsApp4\bin\Debug\System.ValueTuple.xml
+C:\Users\PC\source\repos\WindowsFormsApp4\obj\Debug\WindowsFormsApp4.csproj.CopyComplete
+N:\VSStudio\WindowsFormsApp4-6.6.23\bin\Debug\WindowsFormsApp4.exe.config
+N:\VSStudio\WindowsFormsApp4-6.6.23\bin\Debug\WindowsFormsApp4.exe
+N:\VSStudio\WindowsFormsApp4-6.6.23\bin\Debug\WindowsFormsApp4.pdb
+N:\VSStudio\WindowsFormsApp4-6.6.23\bin\Debug\DryIoc.dll
+N:\VSStudio\WindowsFormsApp4-6.6.23\bin\Debug\System.ValueTuple.dll
+N:\VSStudio\WindowsFormsApp4-6.6.23\bin\Debug\DryIoc.xml
+N:\VSStudio\WindowsFormsApp4-6.6.23\bin\Debug\System.ValueTuple.xml
+N:\VSStudio\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.csprojAssemblyReference.cache
+N:\VSStudio\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.CustomerForm.resources
+N:\VSStudio\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.MainForm.resources
+N:\VSStudio\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.Properties.Resources.resources
+N:\VSStudio\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.StatementForm.resources
+N:\VSStudio\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.csproj.GenerateResource.cache
+N:\VSStudio\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.csproj.CoreCompileInputs.cache
+N:\VSStudio\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.csproj.CopyComplete
+N:\VSStudio\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.exe
+N:\VSStudio\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.pdb
+N:\VSStudio\VISUAL PROGRAMMING\ASSIGNMENT COPY FOR SAVING\WindowsFormsApp4-6.6.23\bin\Debug\WindowsFormsApp4.exe.config
+N:\VSStudio\VISUAL PROGRAMMING\ASSIGNMENT COPY FOR SAVING\WindowsFormsApp4-6.6.23\bin\Debug\WindowsFormsApp4.exe
+N:\VSStudio\VISUAL PROGRAMMING\ASSIGNMENT COPY FOR SAVING\WindowsFormsApp4-6.6.23\bin\Debug\WindowsFormsApp4.pdb
+N:\VSStudio\VISUAL PROGRAMMING\ASSIGNMENT COPY FOR SAVING\WindowsFormsApp4-6.6.23\bin\Debug\DryIoc.dll
+N:\VSStudio\VISUAL PROGRAMMING\ASSIGNMENT COPY FOR SAVING\WindowsFormsApp4-6.6.23\bin\Debug\System.ValueTuple.dll
+N:\VSStudio\VISUAL PROGRAMMING\ASSIGNMENT COPY FOR SAVING\WindowsFormsApp4-6.6.23\bin\Debug\DryIoc.xml
+N:\VSStudio\VISUAL PROGRAMMING\ASSIGNMENT COPY FOR SAVING\WindowsFormsApp4-6.6.23\bin\Debug\System.ValueTuple.xml
+N:\VSStudio\VISUAL PROGRAMMING\ASSIGNMENT COPY FOR SAVING\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.csprojAssemblyReference.cache
+N:\VSStudio\VISUAL PROGRAMMING\ASSIGNMENT COPY FOR SAVING\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.CustomerForm.resources
+N:\VSStudio\VISUAL PROGRAMMING\ASSIGNMENT COPY FOR SAVING\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.MainForm.resources
+N:\VSStudio\VISUAL PROGRAMMING\ASSIGNMENT COPY FOR SAVING\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.Properties.Resources.resources
+N:\VSStudio\VISUAL PROGRAMMING\ASSIGNMENT COPY FOR SAVING\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.StatementForm.resources
+N:\VSStudio\VISUAL PROGRAMMING\ASSIGNMENT COPY FOR SAVING\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.csproj.GenerateResource.cache
+N:\VSStudio\VISUAL PROGRAMMING\ASSIGNMENT COPY FOR SAVING\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.csproj.CoreCompileInputs.cache
+N:\VSStudio\VISUAL PROGRAMMING\ASSIGNMENT COPY FOR SAVING\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.csproj.CopyComplete
+N:\VSStudio\VISUAL PROGRAMMING\ASSIGNMENT COPY FOR SAVING\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.exe
+N:\VSStudio\VISUAL PROGRAMMING\ASSIGNMENT COPY FOR SAVING\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.pdb
+\\kcfs04\StudentHome\20079394\Desktop\Help\WindowsFormsApp4-6.6.23\bin\Debug\WindowsFormsApp4.exe.config
+\\kcfs04\StudentHome\20079394\Desktop\Help\WindowsFormsApp4-6.6.23\bin\Debug\WindowsFormsApp4.exe
+\\kcfs04\StudentHome\20079394\Desktop\Help\WindowsFormsApp4-6.6.23\bin\Debug\WindowsFormsApp4.pdb
+\\kcfs04\StudentHome\20079394\Desktop\Help\WindowsFormsApp4-6.6.23\bin\Debug\DryIoc.dll
+\\kcfs04\StudentHome\20079394\Desktop\Help\WindowsFormsApp4-6.6.23\bin\Debug\System.ValueTuple.dll
+\\kcfs04\StudentHome\20079394\Desktop\Help\WindowsFormsApp4-6.6.23\bin\Debug\DryIoc.xml
+\\kcfs04\StudentHome\20079394\Desktop\Help\WindowsFormsApp4-6.6.23\bin\Debug\System.ValueTuple.xml
+\\kcfs04\StudentHome\20079394\Desktop\Help\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.csprojAssemblyReference.cache
+\\kcfs04\StudentHome\20079394\Desktop\Help\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.CustomerForm.resources
+\\kcfs04\StudentHome\20079394\Desktop\Help\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.MainForm.resources
+\\kcfs04\StudentHome\20079394\Desktop\Help\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.Properties.Resources.resources
+\\kcfs04\StudentHome\20079394\Desktop\Help\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.StatementForm.resources
+\\kcfs04\StudentHome\20079394\Desktop\Help\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.csproj.GenerateResource.cache
+\\kcfs04\StudentHome\20079394\Desktop\Help\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.csproj.CoreCompileInputs.cache
+\\kcfs04\StudentHome\20079394\Desktop\Help\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.csproj.CopyComplete
+\\kcfs04\StudentHome\20079394\Desktop\Help\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.exe
+\\kcfs04\StudentHome\20079394\Desktop\Help\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.pdb
+N:\selected_files_2023623_112441\WindowsFormsApp4-6.6.23\bin\Debug\WindowsFormsApp4.exe.config
+N:\selected_files_2023623_112441\WindowsFormsApp4-6.6.23\bin\Debug\WindowsFormsApp4.exe
+N:\selected_files_2023623_112441\WindowsFormsApp4-6.6.23\bin\Debug\WindowsFormsApp4.pdb
+N:\selected_files_2023623_112441\WindowsFormsApp4-6.6.23\bin\Debug\DryIoc.dll
+N:\selected_files_2023623_112441\WindowsFormsApp4-6.6.23\bin\Debug\System.ValueTuple.dll
+N:\selected_files_2023623_112441\WindowsFormsApp4-6.6.23\bin\Debug\DryIoc.xml
+N:\selected_files_2023623_112441\WindowsFormsApp4-6.6.23\bin\Debug\System.ValueTuple.xml
+N:\selected_files_2023623_112441\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.csprojAssemblyReference.cache
+N:\selected_files_2023623_112441\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.CustomerForm.resources
+N:\selected_files_2023623_112441\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.MainForm.resources
+N:\selected_files_2023623_112441\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.Properties.Resources.resources
+N:\selected_files_2023623_112441\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.StatementForm.resources
+N:\selected_files_2023623_112441\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.csproj.GenerateResource.cache
+N:\selected_files_2023623_112441\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.csproj.CoreCompileInputs.cache
+N:\selected_files_2023623_112441\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.csproj.CopyComplete
+N:\selected_files_2023623_112441\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.exe
+N:\selected_files_2023623_112441\WindowsFormsApp4-6.6.23\obj\Debug\WindowsFormsApp4.pdb
+\\kcfs04\StudentHome\20038065\VSStudio\WindowsFormsApp4-6.6.23 (BrandonS)\bin\Debug\WindowsFormsApp4.exe.config
+\\kcfs04\StudentHome\20038065\VSStudio\WindowsFormsApp4-6.6.23 (BrandonS)\bin\Debug\WindowsFormsApp4.exe
+\\kcfs04\StudentHome\20038065\VSStudio\WindowsFormsApp4-6.6.23 (BrandonS)\bin\Debug\WindowsFormsApp4.pdb
+\\kcfs04\StudentHome\20038065\VSStudio\WindowsFormsApp4-6.6.23 (BrandonS)\bin\Debug\DryIoc.dll
+\\kcfs04\StudentHome\20038065\VSStudio\WindowsFormsApp4-6.6.23 (BrandonS)\bin\Debug\System.ValueTuple.dll
+\\kcfs04\StudentHome\20038065\VSStudio\WindowsFormsApp4-6.6.23 (BrandonS)\bin\Debug\DryIoc.xml
+\\kcfs04\StudentHome\20038065\VSStudio\WindowsFormsApp4-6.6.23 (BrandonS)\bin\Debug\System.ValueTuple.xml
+\\kcfs04\StudentHome\20038065\VSStudio\WindowsFormsApp4-6.6.23 (BrandonS)\obj\Debug\WindowsFormsApp4.csprojAssemblyReference.cache
+\\kcfs04\StudentHome\20038065\VSStudio\WindowsFormsApp4-6.6.23 (BrandonS)\obj\Debug\WindowsFormsApp4.CustomerForm.resources
+\\kcfs04\StudentHome\20038065\VSStudio\WindowsFormsApp4-6.6.23 (BrandonS)\obj\Debug\WindowsFormsApp4.MainForm.resources
+\\kcfs04\StudentHome\20038065\VSStudio\WindowsFormsApp4-6.6.23 (BrandonS)\obj\Debug\WindowsFormsApp4.Properties.Resources.resources
+\\kcfs04\StudentHome\20038065\VSStudio\WindowsFormsApp4-6.6.23 (BrandonS)\obj\Debug\WindowsFormsApp4.StatementForm.resources
+\\kcfs04\StudentHome\20038065\VSStudio\WindowsFormsApp4-6.6.23 (BrandonS)\obj\Debug\WindowsFormsApp4.csproj.GenerateResource.cache
+\\kcfs04\StudentHome\20038065\VSStudio\WindowsFormsApp4-6.6.23 (BrandonS)\obj\Debug\WindowsFormsApp4.csproj.CoreCompileInputs.cache
+\\kcfs04\StudentHome\20038065\VSStudio\WindowsFormsApp4-6.6.23 (BrandonS)\obj\Debug\WindowsFormsApp4.csproj.CopyComplete
+\\kcfs04\StudentHome\20038065\VSStudio\WindowsFormsApp4-6.6.23 (BrandonS)\obj\Debug\WindowsFormsApp4.exe
+\\kcfs04\StudentHome\20038065\VSStudio\WindowsFormsApp4-6.6.23 (BrandonS)\obj\Debug\WindowsFormsApp4.pdb
+C:\Users\PC\source\repos\BrandonS-visual programming\bin\Debug\WindowsFormsApp4.exe.config
+C:\Users\PC\source\repos\BrandonS-visual programming\bin\Debug\WindowsFormsApp4.exe
+C:\Users\PC\source\repos\BrandonS-visual programming\bin\Debug\WindowsFormsApp4.pdb
+C:\Users\PC\source\repos\BrandonS-visual programming\bin\Debug\DryIoc.dll
+C:\Users\PC\source\repos\BrandonS-visual programming\bin\Debug\System.ValueTuple.dll
+C:\Users\PC\source\repos\BrandonS-visual programming\bin\Debug\DryIoc.xml
+C:\Users\PC\source\repos\BrandonS-visual programming\bin\Debug\System.ValueTuple.xml
+C:\Users\PC\source\repos\BrandonS-visual programming\obj\Debug\WindowsFormsApp4.csproj.AssemblyReference.cache
+C:\Users\PC\source\repos\BrandonS-visual programming\obj\Debug\WindowsFormsApp4.csproj.SuggestedBindingRedirects.cache
+C:\Users\PC\source\repos\BrandonS-visual programming\obj\Debug\WindowsFormsApp4.CustomerForm.resources
+C:\Users\PC\source\repos\BrandonS-visual programming\obj\Debug\WindowsFormsApp4.MainForm.resources
+C:\Users\PC\source\repos\BrandonS-visual programming\obj\Debug\WindowsFormsApp4.Properties.Resources.resources
+C:\Users\PC\source\repos\BrandonS-visual programming\obj\Debug\WindowsFormsApp4.StatementForm.resources
+C:\Users\PC\source\repos\BrandonS-visual programming\obj\Debug\WindowsFormsApp4.csproj.GenerateResource.cache
+C:\Users\PC\source\repos\BrandonS-visual programming\obj\Debug\WindowsFormsApp4.csproj.CoreCompileInputs.cache
+C:\Users\PC\source\repos\BrandonS-visual programming\obj\Debug\WindowsFormsApp4.csproj.CopyComplete
+C:\Users\PC\source\repos\BrandonS-visual programming\obj\Debug\WindowsFormsApp4.exe
+C:\Users\PC\source\repos\BrandonS-visual programming\obj\Debug\WindowsFormsApp4.pdb
+\\kcfs02\StaffHome\Ali.Bali\VSStudio\BrandonS-visual programming\bin\Debug\WindowsFormsApp4.exe.config
+\\kcfs02\StaffHome\Ali.Bali\VSStudio\BrandonS-visual programming\bin\Debug\WindowsFormsApp4.exe
+\\kcfs02\StaffHome\Ali.Bali\VSStudio\BrandonS-visual programming\bin\Debug\WindowsFormsApp4.pdb
+\\kcfs02\StaffHome\Ali.Bali\VSStudio\BrandonS-visual programming\bin\Debug\DryIoc.dll
+\\kcfs02\StaffHome\Ali.Bali\VSStudio\BrandonS-visual programming\bin\Debug\System.ValueTuple.dll
+\\kcfs02\StaffHome\Ali.Bali\VSStudio\BrandonS-visual programming\bin\Debug\DryIoc.xml
+\\kcfs02\StaffHome\Ali.Bali\VSStudio\BrandonS-visual programming\bin\Debug\System.ValueTuple.xml
+\\kcfs02\StaffHome\Ali.Bali\VSStudio\BrandonS-visual programming\obj\Debug\WindowsFormsApp4.csprojAssemblyReference.cache
+\\kcfs02\StaffHome\Ali.Bali\VSStudio\BrandonS-visual programming\obj\Debug\WindowsFormsApp4.CustomerForm.resources
+\\kcfs02\StaffHome\Ali.Bali\VSStudio\BrandonS-visual programming\obj\Debug\WindowsFormsApp4.MainForm.resources
+\\kcfs02\StaffHome\Ali.Bali\VSStudio\BrandonS-visual programming\obj\Debug\WindowsFormsApp4.Properties.Resources.resources
+\\kcfs02\StaffHome\Ali.Bali\VSStudio\BrandonS-visual programming\obj\Debug\WindowsFormsApp4.StatementForm.resources
+\\kcfs02\StaffHome\Ali.Bali\VSStudio\BrandonS-visual programming\obj\Debug\WindowsFormsApp4.csproj.GenerateResource.cache
+\\kcfs02\StaffHome\Ali.Bali\VSStudio\BrandonS-visual programming\obj\Debug\WindowsFormsApp4.csproj.CoreCompileInputs.cache
+\\kcfs02\StaffHome\Ali.Bali\VSStudio\BrandonS-visual programming\obj\Debug\WindowsFormsApp4.csproj.CopyComplete
+\\kcfs02\StaffHome\Ali.Bali\VSStudio\BrandonS-visual programming\obj\Debug\WindowsFormsApp4.exe
+\\kcfs02\StaffHome\Ali.Bali\VSStudio\BrandonS-visual programming\obj\Debug\WindowsFormsApp4.pdb
+\\kcfs02\StaffHome\Ali.Bali\VSStudio\Sample to improve-Visual Prpgramming\obj\Debug\WindowsFormsApp4.csprojAssemblyReference.cache
+\\kcfs02\StaffHome\Ali.Bali\VSStudio\Sample to improve-Visual Prpgramming\obj\Debug\WindowsFormsApp4.CustomerForm.resources
+\\kcfs02\StaffHome\Ali.Bali\VSStudio\Sample to improve-Visual Prpgramming\obj\Debug\WindowsFormsApp4.MainForm.resources
+\\kcfs02\StaffHome\Ali.Bali\VSStudio\Sample to improve-Visual Prpgramming\obj\Debug\WindowsFormsApp4.Properties.Resources.resources
+\\kcfs02\StaffHome\Ali.Bali\VSStudio\Sample to improve-Visual Prpgramming\obj\Debug\WindowsFormsApp4.StatementForm.resources
+\\kcfs02\StaffHome\Ali.Bali\VSStudio\Sample to improve-Visual Prpgramming\obj\Debug\WindowsFormsApp4.csproj.GenerateResource.cache
+\\kcfs02\StaffHome\Ali.Bali\VSStudio\Sample to improve-Visual Prpgramming\obj\Debug\WindowsFormsApp4.csproj.CoreCompileInputs.cache
+\\kcfs02\StaffHome\Ali.Bali\VSStudio\Sample to improve-Visual Prpgramming\obj\Debug\WindowsFormsApp4.exe
+\\kcfs02\StaffHome\Ali.Bali\VSStudio\Sample to improve-Visual Prpgramming\obj\Debug\WindowsFormsApp4.pdb
+\\kcfs02\StaffHome\Ali.Bali\VSStudio\Sample to improve-Visual Prpgramming\bin\Debug\WindowsFormsApp4.exe.config
+\\kcfs02\StaffHome\Ali.Bali\VSStudio\Sample to improve-Visual Prpgramming\bin\Debug\WindowsFormsApp4.exe
+\\kcfs02\StaffHome\Ali.Bali\VSStudio\Sample to improve-Visual Prpgramming\bin\Debug\WindowsFormsApp4.pdb
+\\kcfs02\StaffHome\Ali.Bali\VSStudio\Sample to improve-Visual Prpgramming\bin\Debug\DryIoc.dll
+\\kcfs02\StaffHome\Ali.Bali\VSStudio\Sample to improve-Visual Prpgramming\bin\Debug\System.ValueTuple.dll
+\\kcfs02\StaffHome\Ali.Bali\VSStudio\Sample to improve-Visual Prpgramming\bin\Debug\DryIoc.xml
+\\kcfs02\StaffHome\Ali.Bali\VSStudio\Sample to improve-Visual Prpgramming\bin\Debug\System.ValueTuple.xml
+\\kcfs02\StaffHome\Ali.Bali\VSStudio\Sample to improve-Visual Prpgramming\obj\Debug\WindowsFormsApp4.csproj.CopyComplete
+\\kcfs04\StudentHome\20113978\VSStudio\Sample to improve-Visual Prpgramming\bin\Debug\WindowsFormsApp4.exe.config
+\\kcfs04\StudentHome\20113978\VSStudio\Sample to improve-Visual Prpgramming\bin\Debug\WindowsFormsApp4.exe
+\\kcfs04\StudentHome\20113978\VSStudio\Sample to improve-Visual Prpgramming\bin\Debug\WindowsFormsApp4.pdb
+\\kcfs04\StudentHome\20113978\VSStudio\Sample to improve-Visual Prpgramming\bin\Debug\DryIoc.dll
+\\kcfs04\StudentHome\20113978\VSStudio\Sample to improve-Visual Prpgramming\bin\Debug\System.ValueTuple.dll
+\\kcfs04\StudentHome\20113978\VSStudio\Sample to improve-Visual Prpgramming\bin\Debug\DryIoc.xml
+\\kcfs04\StudentHome\20113978\VSStudio\Sample to improve-Visual Prpgramming\bin\Debug\System.ValueTuple.xml
+\\kcfs04\StudentHome\20113978\VSStudio\Sample to improve-Visual Prpgramming\obj\Debug\WindowsFormsApp4.csprojAssemblyReference.cache
+\\kcfs04\StudentHome\20113978\VSStudio\Sample to improve-Visual Prpgramming\obj\Debug\WindowsFormsApp4.CustomerForm.resources
+\\kcfs04\StudentHome\20113978\VSStudio\Sample to improve-Visual Prpgramming\obj\Debug\WindowsFormsApp4.MainForm.resources
+\\kcfs04\StudentHome\20113978\VSStudio\Sample to improve-Visual Prpgramming\obj\Debug\WindowsFormsApp4.Properties.Resources.resources
+\\kcfs04\StudentHome\20113978\VSStudio\Sample to improve-Visual Prpgramming\obj\Debug\WindowsFormsApp4.StatementForm.resources
+\\kcfs04\StudentHome\20113978\VSStudio\Sample to improve-Visual Prpgramming\obj\Debug\WindowsFormsApp4.csproj.GenerateResource.cache
+\\kcfs04\StudentHome\20113978\VSStudio\Sample to improve-Visual Prpgramming\obj\Debug\WindowsFormsApp4.csproj.CoreCompileInputs.cache
+\\kcfs04\StudentHome\20113978\VSStudio\Sample to improve-Visual Prpgramming\obj\Debug\WindowsFormsApp4.csproj.CopyComplete
+\\kcfs04\StudentHome\20113978\VSStudio\Sample to improve-Visual Prpgramming\obj\Debug\WindowsFormsApp4.exe
+\\kcfs04\StudentHome\20113978\VSStudio\Sample to improve-Visual Prpgramming\obj\Debug\WindowsFormsApp4.pdb
+C:\Users\USER\Desktop\Sample to improve-Visual Prpgramming\obj\Debug\WindowsFormsApp4.csproj.AssemblyReference.cache
+C:\Users\USER\Desktop\Sample to improve-Visual Prpgramming\obj\Debug\WindowsFormsApp4.CustomerForm.resources
+C:\Users\USER\Desktop\Sample to improve-Visual Prpgramming\obj\Debug\WindowsFormsApp4.MainForm.resources
+C:\Users\USER\Desktop\Sample to improve-Visual Prpgramming\obj\Debug\WindowsFormsApp4.Properties.Resources.resources
+C:\Users\USER\Desktop\Sample to improve-Visual Prpgramming\obj\Debug\WindowsFormsApp4.StatementForm.resources
+C:\Users\USER\Desktop\Sample to improve-Visual Prpgramming\obj\Debug\WindowsFormsApp4.csproj.GenerateResource.cache
+C:\Users\USER\Desktop\Sample to improve-Visual Prpgramming\obj\Debug\WindowsFormsApp4.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\Sample to improve-Visual Prpgramming\bin\Debug\WindowsFormsApp4.exe.config
+C:\Users\USER\Desktop\Sample to improve-Visual Prpgramming\bin\Debug\WindowsFormsApp4.exe
+C:\Users\USER\Desktop\Sample to improve-Visual Prpgramming\bin\Debug\WindowsFormsApp4.pdb
+C:\Users\USER\Desktop\Sample to improve-Visual Prpgramming\bin\Debug\DryIoc.dll
+C:\Users\USER\Desktop\Sample to improve-Visual Prpgramming\bin\Debug\System.ValueTuple.dll
+C:\Users\USER\Desktop\Sample to improve-Visual Prpgramming\bin\Debug\DryIoc.xml
+C:\Users\USER\Desktop\Sample to improve-Visual Prpgramming\bin\Debug\System.ValueTuple.xml
+C:\Users\USER\Desktop\Sample to improve-Visual Prpgramming\obj\Debug\WindowsFormsApp4.csproj.CopyComplete
+C:\Users\USER\Desktop\Sample to improve-Visual Prpgramming\obj\Debug\WindowsFormsApp4.exe
+C:\Users\USER\Desktop\Sample to improve-Visual Prpgramming\obj\Debug\WindowsFormsApp4.pdb
