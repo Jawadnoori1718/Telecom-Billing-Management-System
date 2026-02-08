@@ -112,21 +112,14 @@ Email billing notifications
 Payment gateway support
 Analytics dashboard
 Cloud backup & mobile companion app
+
+
 👨‍💻 Author
 Jawad Noori
 Computer Science Student & Aspiring Software Engineer
 GitHub:
 https://github.com/javadnoori1718
 
+
 📄 License
 This project is for educational purposes and is released under the MIT License.
-
----
-
-If you want, I can also make you:
-
-- a **perfect GitHub portfolio description** for this repo  
-- a **CV project description** (very important for internships)  
-- a **LinkedIn project post** that sounds professional  
-
-Just tell me which one you want next.
